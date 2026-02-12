@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="عقار فلو - أول منصة عقارية بنمط TikTok في المنطقة. فيديوهات قصيرة، ذكاء اصطناعي، ونمو بلا حدود.">
+    <meta property="og:title" content="عقار فلو | مستقبل التسويق العقاري">
+    <meta property="og:description" content="أول منصة عقارية بنمط TikTok في المنطقة — فيديوهات قصيرة، ذكاء اصطناعي، ونمو بلا حدود">
+    <meta property="og:type" content="website">
+    <title>عقار فلو | مستقبل التسويق العقاري</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== SCROLL PROGRESS BAR ========== -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar__inner">
+            <a href="#hero" class="logo">
+                <i class="fas fa-play-circle logo__icon"></i>
+                <span class="logo__text">عقار فلو</span>
+            </a>
+
+            <div class="nav__links" id="navLinks">
+                <a href="#vision" class="nav__link active">الرؤية</a>
+                <a href="#platform" class="nav__link">المنصة</a>
+                <a href="#ai" class="nav__link">الذكاء الاصطناعي</a>
+                <a href="#ads" class="nav__link">الإعلانات</a>
+                <a href="#market" class="nav__link">الأرقام</a>
+            </div>
+
+            <div class="navbar__actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="#contact" class="btn btn--primary btn--sm">تواصل معنا</a>
+                <button class="hamburger" id="hamburger" aria-label="القائمة">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        <div class="nav__overlay" id="navOverlay"></div>
+    </nav>
+
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="hero" style="background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200');">
+        <div class="hero__overlay"></div>
+        <div class="hero__particles" id="heroParticles"></div>
+        <div class="container hero__content">
+            <span class="hero__badge" data-animate="fade-up">
+                <i class="fas fa-rocket"></i>
+                منصة عقارية من الجيل القادم
+            </span>
+            <h1 class="hero__title" data-animate="fade-up" data-delay="100">
+                مستقبل التسويق العقاري<br>يبدأ من هنا
+            </h1>
+            <p class="hero__subtitle" data-animate="fade-up" data-delay="200">
+                أول منصة عقارية بنمط TikTok في المنطقة — فيديوهات قصيرة، ذكاء اصطناعي، ونمو بلا حدود
+            </p>
+            <div class="hero__actions" data-animate="fade-up" data-delay="300">
+                <a href="#platform" class="btn btn--primary btn--lg">
+                    <span>اكتشف المنصة</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+                <a href="#" class="btn btn--outline btn--lg" id="watchDemo">
+                    <i class="fas fa-play"></i>
+                    <span>شاهد العرض</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero__stats">
+            <div class="container hero__stats-inner">
+                <div class="hero__stat">
+                    <span class="hero__stat-number counter" data-target="27" data-suffix="+">0</span>
+                    <span class="hero__stat-label">شاشة</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number counter" data-target="16">0</span>
+                    <span class="hero__stat-label">جدول بيانات</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number counter" data-target="4">0</span>
+                    <span class="hero__stat-label">أنظمة ذكية</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number counter" data-target="3">0</span>
+                    <span class="hero__stat-label">مصادر دخل</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== PROBLEM SECTION ========== -->
+    <section class="section problem" id="vision">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-exclamation-triangle"></i> التحدي</span>
+                <h2 class="section__title">المشكلة التي نحلها</h2>
+                <p class="section__subtitle">السوق العقاري يعاني من 3 مشاكل أساسية تمنع نموه الرقمي</p>
+            </div>
+            <div class="problem__grid">
+                <div class="problem__card problem__card--red" data-animate="fade-up" data-delay="100">
+                    <div class="problem__icon"><i class="fas fa-eye-slash"></i></div>
+                    <h3>البحث التقليدي ممل</h3>
+                    <p>صور ثابتة ونصوص طويلة لا تجذب الجيل الجديد. 78% من السعوديين يفضلون الفيديو القصير على المحتوى التقليدي.</p>
+                </div>
+                <div class="problem__card problem__card--yellow" data-animate="fade-up" data-delay="200">
+                    <div class="problem__icon"><i class="fas fa-tools"></i></div>
+                    <h3>المسوقين بلا أدوات ذكية</h3>
+                    <p>لا يوجد منصة متخصصة للتسويق العقاري بالفيديو. المسوقين يعتمدون على سناب شات وانستغرام بدون أدوات تحليل.</p>
+                </div>
+                <div class="problem__card problem__card--blue" data-animate="fade-up" data-delay="300">
+                    <div class="problem__icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>الشركات بلا رؤية</h3>
+                    <p>لا تحليلات ولا أدوات لإدارة فرق المسوقين. الشركات لا تعرف أداء مسوقيها أو اتجاهات السوق.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== SOLUTION / PLATFORM ========== -->
+    <section class="section platform" id="platform">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-lightbulb"></i> الحل</span>
+                <h2 class="section__title">الحل: عقار فلو</h2>
+                <p class="section__subtitle">تجربة TikTok + ذكاء اصطناعي + أدوات احترافية</p>
+            </div>
+            <div class="platform__layout">
+                <div class="platform__mockup" data-animate="zoom-in">
+                    <div class="phone-frame">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800" alt="تطبيق عقار فلو" loading="lazy">
+                        <div class="phone-frame__swipe">
+                            <i class="fas fa-hand-pointer"></i>
+                            <span>اسحب لأعلى</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="platform__features">
+                    <div class="platform__feature" data-animate="fade-right" data-delay="100">
+                        <div class="platform__feature-icon" style="background: linear-gradient(135deg, #6C5CE7, #a29bfe);">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <div>
+                            <h3>Feed بنمط TikTok</h3>
+                            <p>تصفح العقارات بسحب بسيط — فيديوهات قصيرة 15-60 ثانية</p>
+                        </div>
+                    </div>
+                    <div class="platform__feature" data-animate="fade-right" data-delay="200">
+                        <div class="platform__feature-icon" style="background: linear-gradient(135deg, #00CECE, #74b9ff);">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div>
+                            <h3>ذكاء اصطناعي</h3>
+                            <p>توصيات مخصصة لكل مستخدم بناءً على تفضيلاته وسلوكه</p>
+                        </div>
+                    </div>
+                    <div class="platform__feature" data-animate="fade-right" data-delay="300">
+                        <div class="platform__feature-icon" style="background: linear-gradient(135deg, #fd79a8, #e84393);">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div>
+                            <h3>تحليلات متقدمة</h3>
+                            <p>تقارير ذكية للمسوقين والشركات بدعم GPT-4</p>
+                        </div>
+                    </div>
+                    <div class="platform__feature" data-animate="fade-right" data-delay="400">
+                        <div class="platform__feature-icon" style="background: linear-gradient(135deg, #00b894, #55efc4);">
+                            <i class="fas fa-ad"></i>
+                        </div>
+                        <div>
+                            <h3>نظام إعلانات</h3>
+                            <p>مصدر دخل مستدام مع 4 أنواع إعلانات و4 نماذج دفع</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== USERS SECTION ========== -->
+    <section class="section users" id="users">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-users"></i> المستخدمون</span>
+                <h2 class="section__title">4 أطراف، منصة واحدة</h2>
+                <p class="section__subtitle">كل طرف لديه تجربة مصممة خصيصاً لاحتياجاته</p>
+            </div>
+            <div class="users__grid">
+                <!-- Clients -->
+                <div class="user-card user-card--blue" data-animate="fade-up" data-delay="100">
+                    <div class="user-card__header">
+                        <div class="user-card__icon"><i class="fas fa-user"></i></div>
+                        <div>
+                            <h3>العملاء</h3>
+                            <span class="user-card__badge">7 شاشات</span>
+                        </div>
+                    </div>
+                    <ul class="user-card__list">
+                        <li><i class="fas fa-check"></i> تصفح TikTok Feed</li>
+                        <li><i class="fas fa-check"></i> تفاصيل العقار</li>
+                        <li><i class="fas fa-check"></i> البحث والفلاتر</li>
+                        <li><i class="fas fa-check"></i> المفضلة</li>
+                        <li><i class="fas fa-check"></i> حجز المعاينة</li>
+                        <li><i class="fas fa-check"></i> الملف الشخصي</li>
+                        <li><i class="fas fa-check"></i> تفضيلات ذكية</li>
+                    </ul>
+                </div>
+
+                <!-- Agents -->
+                <div class="user-card user-card--green" data-animate="fade-up" data-delay="200">
+                    <div class="user-card__header">
+                        <div class="user-card__icon"><i class="fas fa-briefcase"></i></div>
+                        <div>
+                            <h3>المسوقين</h3>
+                            <span class="user-card__badge">6 شاشات</span>
+                        </div>
+                    </div>
+                    <ul class="user-card__list">
+                        <li><i class="fas fa-check"></i> لوحة التحكم</li>
+                        <li><i class="fas fa-check"></i> إدارة العقارات</li>
+                        <li><i class="fas fa-check"></i> رفع الفيديو</li>
+                        <li><i class="fas fa-check"></i> تقويم الحجوزات</li>
+                        <li><i class="fas fa-check"></i> تحليلات AI</li>
+                        <li><i class="fas fa-check"></i> تحليل المحتوى</li>
+                    </ul>
+                </div>
+
+                <!-- Companies -->
+                <div class="user-card user-card--purple" data-animate="fade-up" data-delay="300">
+                    <div class="user-card__header">
+                        <div class="user-card__icon"><i class="fas fa-building"></i></div>
+                        <div>
+                            <h3>الشركات</h3>
+                            <span class="user-card__badge">5 شاشات</span>
+                        </div>
+                    </div>
+                    <ul class="user-card__list">
+                        <li><i class="fas fa-check"></i> لوحة تحكم الشركة</li>
+                        <li><i class="fas fa-check"></i> إدارة الفريق (50 مسوق)</li>
+                        <li><i class="fas fa-check"></i> عقارات الفريق</li>
+                        <li><i class="fas fa-check"></i> تحليلات AI للفريق</li>
+                        <li><i class="fas fa-check"></i> تقارير المسوقين</li>
+                    </ul>
+                </div>
+
+                <!-- Admin -->
+                <div class="user-card user-card--orange" data-animate="fade-up" data-delay="400">
+                    <div class="user-card__header">
+                        <div class="user-card__icon"><i class="fas fa-shield-alt"></i></div>
+                        <div>
+                            <h3>الإدارة</h3>
+                            <span class="user-card__badge">4 شاشات</span>
+                        </div>
+                    </div>
+                    <ul class="user-card__list">
+                        <li><i class="fas fa-check"></i> لوحة الإدارة</li>
+                        <li><i class="fas fa-check"></i> إدارة المستخدمين</li>
+                        <li><i class="fas fa-check"></i> مراجعة الإعلانات</li>
+                        <li><i class="fas fa-check"></i> إيرادات المنصة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== AI ANALYTICS SECTION ========== -->
+    <section class="section ai" id="ai">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-robot"></i> الذكاء الاصطناعي</span>
+                <h2 class="section__title">ذكاء اصطناعي يقود النجاح</h2>
+                <p class="section__subtitle">تحليلات مدعومة بـ GPT-4 تساعد المسوقين والشركات على اتخاذ قرارات أذكى</p>
+            </div>
+            <div class="ai__layout">
+                <div class="ai__content" data-animate="fade-right">
+                    <div class="ai__report">
+                        <div class="ai__report-header">
+                            <i class="fas fa-robot"></i>
+                            <span>تقرير الأداء الذكي</span>
+                        </div>
+                        <div class="ai__report-body">
+                            <p class="typing-text"></p>
+                            <span class="typing-cursor">|</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai__features" data-animate="fade-left">
+                    <div class="ai__feature">
+                        <div class="ai__feature-icon"><i class="fas fa-user-chart"></i></div>
+                        <h3>تحليلات المسوق</h3>
+                        <p>أداء المحتوى، توصيات التحسين، مقارنة المنافسين</p>
+                    </div>
+                    <div class="ai__feature">
+                        <div class="ai__feature-icon"><i class="fas fa-building"></i></div>
+                        <h3>تحليلات الشركة</h3>
+                        <p>أداء الفريق، محفظة العقارات، اتجاهات السوق</p>
+                    </div>
+                    <div class="ai__feature">
+                        <div class="ai__feature-icon"><i class="fas fa-video"></i></div>
+                        <h3>تحليل المحتوى</h3>
+                        <p>تحليل الفيديو، اقتراح محتوى، أفضل أوقات النشر</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== SMART RECOMMENDATIONS ========== -->
+    <section class="section recommendations" id="recommendations">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-magic"></i> التوصيات</span>
+                <h2 class="section__title">توصيات ذكية لكل عميل</h2>
+                <p class="section__subtitle">نظام يفهم كل عميل ويعرض له العقارات المناسبة بالضبط</p>
+            </div>
+
+            <!-- Flow Diagram -->
+            <div class="recommendations__flow" data-animate="fade-up">
+                <div class="flow__box">
+                    <i class="fas fa-sliders-h"></i>
+                    <span>تفضيلات المستخدم</span>
+                </div>
+                <div class="flow__arrow"><i class="fas fa-plus"></i></div>
+                <div class="flow__box">
+                    <i class="fas fa-mouse-pointer"></i>
+                    <span>تتبع السلوك</span>
+                </div>
+                <div class="flow__arrow"><i class="fas fa-arrow-left"></i></div>
+                <div class="flow__box flow__box--highlight">
+                    <i class="fas fa-cogs"></i>
+                    <span>خوارزمية ذكية</span>
+                </div>
+                <div class="flow__arrow"><i class="fas fa-arrow-left"></i></div>
+                <div class="flow__box">
+                    <i class="fas fa-home"></i>
+                    <span>عقارات مخصصة</span>
+                </div>
+            </div>
+
+            <!-- 8 Places -->
+            <div class="recommendations__grid" data-animate="fade-up" data-delay="200">
+                <div class="rec__card"><i class="fas fa-play-circle"></i><span>Feed</span></div>
+                <div class="rec__card"><i class="fas fa-star"></i><span>مقترح لك</span></div>
+                <div class="rec__card"><i class="fas fa-clone"></i><span>عقارات مشابهة</span></div>
+                <div class="rec__card"><i class="fas fa-map-marker-alt"></i><span>منطقتك المفضلة</span></div>
+                <div class="rec__card"><i class="fas fa-fire"></i><span>رائج</span></div>
+                <div class="rec__card"><i class="fas fa-search"></i><span>بحث ذكي</span></div>
+                <div class="rec__card"><i class="fas fa-bell"></i><span>إشعارات</span></div>
+                <div class="rec__card"><i class="fas fa-envelope"></i><span>إيميل أسبوعي</span></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== ADS & REVENUE SECTION ========== -->
+    <section class="section ads" id="ads">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-bullhorn"></i> الإيرادات</span>
+                <h2 class="section__title">نظام إعلانات = نمو مستدام</h2>
+                <p class="section__subtitle">4 أنواع إعلانات و4 نماذج دفع تضمن إيرادات متنوعة ومستقرة</p>
+            </div>
+
+            <!-- Ad Types -->
+            <div class="ads__types" data-animate="fade-up">
+                <div class="ads__type" data-animate="fade-up" data-delay="100">
+                    <div class="ads__type-icon" style="background: linear-gradient(135deg, #6C5CE7, #a29bfe);"><i class="fas fa-home"></i></div>
+                    <h3>عقار ممول في الـ Feed</h3>
+                    <p>يظهر كل 5-8 عقارات عادية بعلامة "ممول"</p>
+                </div>
+                <div class="ads__type" data-animate="fade-up" data-delay="200">
+                    <div class="ads__type-icon" style="background: linear-gradient(135deg, #00CECE, #74b9ff);"><i class="fas fa-user-tie"></i></div>
+                    <h3>بروفايل مميز</h3>
+                    <p>أولوية في نتائج البحث مع شارة "مميز"</p>
+                </div>
+                <div class="ads__type" data-animate="fade-up" data-delay="300">
+                    <div class="ads__type-icon" style="background: linear-gradient(135deg, #fd79a8, #e84393);"><i class="fas fa-image"></i></div>
+                    <h3>بانرات إعلانية</h3>
+                    <p>في صفحة البحث والتفاصيل ولوحة التحكم</p>
+                </div>
+                <div class="ads__type" data-animate="fade-up" data-delay="400">
+                    <div class="ads__type-icon" style="background: linear-gradient(135deg, #fdcb6e, #e17055);"><i class="fas fa-crown"></i></div>
+                    <h3>قائمة مميزة</h3>
+                    <p>أعلى نتائج البحث مع إطار مميز</p>
+                </div>
+            </div>
+
+            <!-- Subscription Tiers -->
+            <div class="ads__tiers" data-animate="fade-up" data-delay="200">
+                <div class="tier-card">
+                    <div class="tier-card__header tier-card__header--basic">
+                        <h3>أساسية</h3>
+                    </div>
+                    <ul class="tier-card__features">
+                        <li><i class="fas fa-check"></i> 5,000 ظهور في الـ Feed</li>
+                        <li><i class="fas fa-check"></i> شارة مميزة</li>
+                        <li><i class="fas fa-check"></i> تقرير AI واحد</li>
+                    </ul>
+                </div>
+                <div class="tier-card">
+                    <div class="tier-card__header tier-card__header--pro">
+                        <h3>متقدمة</h3>
+                    </div>
+                    <ul class="tier-card__features">
+                        <li><i class="fas fa-check"></i> 20,000 ظهور</li>
+                        <li><i class="fas fa-check"></i> أولوية في البحث</li>
+                        <li><i class="fas fa-check"></i> تقارير AI أسبوعية</li>
+                        <li><i class="fas fa-check"></i> 2 عقار مميز</li>
+                    </ul>
+                </div>
+                <div class="tier-card tier-card--popular">
+                    <div class="tier-card__header tier-card__header--premium">
+                        <span class="tier-card__popular-badge">الأكثر طلباً</span>
+                        <h3>احترافية</h3>
+                    </div>
+                    <ul class="tier-card__features">
+                        <li><i class="fas fa-check"></i> 50,000 ظهور</li>
+                        <li><i class="fas fa-check"></i> أولوية قصوى</li>
+                        <li><i class="fas fa-check"></i> تقارير AI يومية</li>
+                        <li><i class="fas fa-check"></i> 5 عقارات مميزة</li>
+                        <li><i class="fas fa-check"></i> بانر في البحث</li>
+                    </ul>
+                </div>
+                <div class="tier-card">
+                    <div class="tier-card__header tier-card__header--enterprise">
+                        <h3>شركات</h3>
+                    </div>
+                    <ul class="tier-card__features">
+                        <li><i class="fas fa-check"></i> 150,000 ظهور</li>
+                        <li><i class="fas fa-check"></i> كل المميزات</li>
+                        <li><i class="fas fa-check"></i> لوحة تحكم إعلانات</li>
+                        <li><i class="fas fa-check"></i> تحليلات متقدمة</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Payment Models -->
+            <div class="ads__payment" data-animate="fade-up">
+                <h3>نماذج الدفع</h3>
+                <div class="ads__payment-badges">
+                    <span class="payment-badge">CPM <small>لكل 1000 ظهور</small></span>
+                    <span class="payment-badge">CPC <small>لكل نقرة</small></span>
+                    <span class="payment-badge">CPB <small>لكل حجز</small></span>
+                    <span class="payment-badge">باقات <small>اشتراك شهري</small></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== TECH SECTION ========== -->
+    <section class="section tech" id="tech">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-code"></i> التقنية</span>
+                <h2 class="section__title">بنية تقنية قوية</h2>
+                <p class="section__subtitle">تقنيات حديثة ومجربة تضمن أداء عالي وقابلية توسع</p>
+            </div>
+
+            <!-- Tech Diagram -->
+            <div class="tech__diagram" data-animate="fade-up">
+                <div class="tech__box">
+                    <i class="fab fa-react"></i>
+                    <span>Frontend</span>
+                    <small>Next.js 14</small>
+                </div>
+                <div class="tech__arrow"><i class="fas fa-exchange-alt"></i></div>
+                <div class="tech__box">
+                    <i class="fab fa-node-js"></i>
+                    <span>Backend</span>
+                    <small>Express + TypeScript</small>
+                </div>
+                <div class="tech__arrow"><i class="fas fa-exchange-alt"></i></div>
+                <div class="tech__box">
+                    <i class="fas fa-database"></i>
+                    <span>Database</span>
+                    <small>PostgreSQL + Redis</small>
+                </div>
+                <div class="tech__arrow"><i class="fas fa-exchange-alt"></i></div>
+                <div class="tech__box">
+                    <i class="fas fa-brain"></i>
+                    <span>AI</span>
+                    <small>GPT-4 API</small>
+                </div>
+            </div>
+
+            <!-- Tech Badges -->
+            <div class="tech__badges" data-animate="fade-up" data-delay="200">
+                <span class="tech__badge"><i class="fab fa-react"></i> Next.js 14</span>
+                <span class="tech__badge"><i class="fab fa-node-js"></i> Node.js</span>
+                <span class="tech__badge"><i class="fas fa-database"></i> PostgreSQL</span>
+                <span class="tech__badge"><i class="fas fa-server"></i> Redis</span>
+                <span class="tech__badge"><i class="fas fa-brain"></i> GPT-4</span>
+                <span class="tech__badge"><i class="fas fa-cloud"></i> Cloudflare</span>
+                <span class="tech__badge"><i class="fab fa-js"></i> TypeScript</span>
+                <span class="tech__badge"><i class="fas fa-wind"></i> Tailwind CSS</span>
+            </div>
+
+            <!-- Tech Stats -->
+            <div class="tech__stats" data-animate="fade-up" data-delay="300">
+                <div class="tech__stat">
+                    <span class="tech__stat-number">16+</span>
+                    <span class="tech__stat-label">جدول بيانات</span>
+                </div>
+                <div class="tech__stat">
+                    <span class="tech__stat-number">27+</span>
+                    <span class="tech__stat-label">شاشة</span>
+                </div>
+                <div class="tech__stat">
+                    <span class="tech__stat-number">API</span>
+                    <span class="tech__stat-label">RESTful متكامل</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== DATABASE TABLES ========== -->
+    <section class="section database" id="database">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-table"></i> البيانات</span>
+                <h2 class="section__title">هيكل بيانات متين</h2>
+                <p class="section__subtitle">16 جدول مصمم بعناية لتغطية كل جوانب المنصة</p>
+            </div>
+            <div class="database__grid" data-animate="fade-up">
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="50"><div class="db-card__icon db-card__icon--auth"><i class="fas fa-user"></i></div><div class="db-card__name">المستخدمين</div><div class="db-card__en">users</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="100"><div class="db-card__icon db-card__icon--auth"><i class="fas fa-id-card"></i></div><div class="db-card__name">الملفات الشخصية</div><div class="db-card__en">user_profiles</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="150"><div class="db-card__icon db-card__icon--property"><i class="fas fa-home"></i></div><div class="db-card__name">العقارات</div><div class="db-card__en">properties</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="200"><div class="db-card__icon db-card__icon--property"><i class="fas fa-list-check"></i></div><div class="db-card__name">مميزات العقار</div><div class="db-card__en">property_features</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="250"><div class="db-card__icon db-card__icon--property"><i class="fas fa-map-pin"></i></div><div class="db-card__name">العناوين</div><div class="db-card__en">addresses</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="300"><div class="db-card__icon db-card__icon--property"><i class="fas fa-images"></i></div><div class="db-card__name">الصور والفيديو</div><div class="db-card__en">property_media</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="350"><div class="db-card__icon db-card__icon--property"><i class="fas fa-film"></i></div><div class="db-card__name">الفيديوهات</div><div class="db-card__en">property_videos</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="400"><div class="db-card__icon db-card__icon--interaction"><i class="fas fa-calendar-check"></i></div><div class="db-card__name">الحجوزات</div><div class="db-card__en">bookings</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="450"><div class="db-card__icon db-card__icon--interaction"><i class="fas fa-heart"></i></div><div class="db-card__name">المفضلة</div><div class="db-card__en">favorites</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="500"><div class="db-card__icon db-card__icon--interaction"><i class="fas fa-comments"></i></div><div class="db-card__name">التعليقات</div><div class="db-card__en">comments</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="550"><div class="db-card__icon db-card__icon--interaction"><i class="fas fa-mouse-pointer"></i></div><div class="db-card__name">تفاعلات المستخدم</div><div class="db-card__en">user_interactions</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="600"><div class="db-card__icon db-card__icon--business"><i class="fas fa-city"></i></div><div class="db-card__name">الشركات</div><div class="db-card__en">companies</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="650"><div class="db-card__icon db-card__icon--business"><i class="fas fa-users-cog"></i></div><div class="db-card__name">أعضاء الشركة</div><div class="db-card__en">company_members</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="700"><div class="db-card__icon db-card__icon--business"><i class="fas fa-bell"></i></div><div class="db-card__name">الإشعارات</div><div class="db-card__en">notifications</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="750"><div class="db-card__icon db-card__icon--business"><i class="fas fa-bullhorn"></i></div><div class="db-card__name">الحملات الإعلانية</div><div class="db-card__en">ad_campaigns</div></div>
+                <div class="db-card tilt-card" data-animate="fade-up" data-delay="800"><div class="db-card__icon db-card__icon--interaction"><i class="fas fa-star"></i></div><div class="db-card__name">تقييمات المسوقين</div><div class="db-card__en">agent_ratings</div></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== ALL SCREENS ========== -->
+    <section class="section screens" id="screens">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-mobile-alt"></i> الشاشات</span>
+                <h2 class="section__title">27 شاشة متكاملة</h2>
+                <p class="section__subtitle">كل شاشة مصممة لتقديم أفضل تجربة لكل مستخدم</p>
+            </div>
+            <div class="screens__groups">
+                <div class="screens__group" data-animate="fade-up" data-delay="100">
+                    <div class="screens__group-header screens__group-header--blue">
+                        <i class="fas fa-user"></i> <h3>العملاء</h3> <span class="screens__count">7 شاشات</span>
+                    </div>
+                    <div class="screens__items">
+                        <span class="screen-pill"><i class="fas fa-play"></i> TikTok Feed</span>
+                        <span class="screen-pill"><i class="fas fa-info-circle"></i> تفاصيل العقار</span>
+                        <span class="screen-pill"><i class="fas fa-search"></i> البحث والفلاتر</span>
+                        <span class="screen-pill"><i class="fas fa-heart"></i> المفضلة</span>
+                        <span class="screen-pill"><i class="fas fa-calendar"></i> حجز المعاينة</span>
+                        <span class="screen-pill"><i class="fas fa-user-circle"></i> الملف الشخصي</span>
+                        <span class="screen-pill"><i class="fas fa-sliders-h"></i> التفضيلات</span>
+                    </div>
+                </div>
+                <div class="screens__group" data-animate="fade-up" data-delay="200">
+                    <div class="screens__group-header screens__group-header--green">
+                        <i class="fas fa-briefcase"></i> <h3>المسوقين</h3> <span class="screens__count">6 شاشات</span>
+                    </div>
+                    <div class="screens__items">
+                        <span class="screen-pill"><i class="fas fa-tachometer-alt"></i> لوحة التحكم</span>
+                        <span class="screen-pill"><i class="fas fa-building"></i> إدارة العقارات</span>
+                        <span class="screen-pill"><i class="fas fa-video"></i> رفع الفيديو</span>
+                        <span class="screen-pill"><i class="fas fa-calendar-alt"></i> تقويم الحجوزات</span>
+                        <span class="screen-pill"><i class="fas fa-robot"></i> تحليلات AI</span>
+                        <span class="screen-pill"><i class="fas fa-film"></i> تحليل المحتوى</span>
+                    </div>
+                </div>
+                <div class="screens__group" data-animate="fade-up" data-delay="300">
+                    <div class="screens__group-header screens__group-header--purple">
+                        <i class="fas fa-building"></i> <h3>الشركات</h3> <span class="screens__count">5 شاشات</span>
+                    </div>
+                    <div class="screens__items">
+                        <span class="screen-pill"><i class="fas fa-th-large"></i> لوحة تحكم الشركة</span>
+                        <span class="screen-pill"><i class="fas fa-users-cog"></i> إدارة الفريق</span>
+                        <span class="screen-pill"><i class="fas fa-city"></i> عقارات الفريق</span>
+                        <span class="screen-pill"><i class="fas fa-chart-pie"></i> تحليلات الفريق</span>
+                        <span class="screen-pill"><i class="fas fa-file-alt"></i> تقارير المسوقين</span>
+                    </div>
+                </div>
+                <div class="screens__group" data-animate="fade-up" data-delay="400">
+                    <div class="screens__group-header screens__group-header--orange">
+                        <i class="fas fa-shield-alt"></i> <h3>الإدارة</h3> <span class="screens__count">4 شاشات</span>
+                    </div>
+                    <div class="screens__items">
+                        <span class="screen-pill"><i class="fas fa-cogs"></i> لوحة الإدارة</span>
+                        <span class="screen-pill"><i class="fas fa-user-shield"></i> إدارة المستخدمين</span>
+                        <span class="screen-pill"><i class="fas fa-ad"></i> مراجعة الإعلانات</span>
+                        <span class="screen-pill"><i class="fas fa-coins"></i> إيرادات المنصة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== MARKET OPPORTUNITY ========== -->
+    <section class="section market" id="market">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-chart-line"></i> الفرصة</span>
+                <h2 class="section__title">فرصة السوق</h2>
+                <p class="section__subtitle">السوق العقاري السعودي في أكبر تحول رقمي في تاريخه</p>
+            </div>
+            <div class="market__numbers">
+                <div class="market__number" data-animate="fade-up" data-delay="100">
+                    <div class="market__value">
+                        <span class="counter" data-target="1.3" data-decimal="true" data-suffix="">0</span>
+                        <span class="market__unit">تريليون ريال</span>
+                    </div>
+                    <h3>سوق العقار السعودي</h3>
+                    <p>حجم السوق المتوقع مع رؤية 2030</p>
+                </div>
+                <div class="market__number" data-animate="fade-up" data-delay="200">
+                    <div class="market__value">
+                        <span class="counter" data-target="25" data-suffix="%">0</span>
+                        <span class="market__unit">سنوياً</span>
+                    </div>
+                    <h3>نمو التسويق الرقمي</h3>
+                    <p>معدل نمو الإنفاق على التسويق الرقمي العقاري</p>
+                </div>
+                <div class="market__number" data-animate="fade-up" data-delay="300">
+                    <div class="market__value">
+                        <span class="counter" data-target="78" data-suffix="%">0</span>
+                        <span class="market__unit">من السعوديين</span>
+                    </div>
+                    <h3>مستخدمي الفيديو القصير</h3>
+                    <p>نسبة مستخدمي منصات الفيديو القصير في المملكة</p>
+                </div>
+            </div>
+
+            <div class="market__target" data-animate="fade-up" data-delay="400">
+                <div class="market__target-card">
+                    <i class="fas fa-users"></i>
+                    <h3>B2C</h3>
+                    <p>ملايين الباحثين عن عقارات يريدون تجربة أفضل</p>
+                </div>
+                <div class="market__target-plus"><i class="fas fa-plus"></i></div>
+                <div class="market__target-card">
+                    <i class="fas fa-building"></i>
+                    <h3>B2B</h3>
+                    <p>آلاف المسوقين والشركات يحتاجون أدوات ذكية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== ROADMAP ========== -->
+    <section class="section roadmap" id="roadmap">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag"><i class="fas fa-road"></i> المراحل</span>
+                <h2 class="section__title">خارطة الطريق</h2>
+                <p class="section__subtitle">خطة واضحة من الفكرة إلى الإطلاق في 26 أسبوع</p>
+            </div>
+            <div class="roadmap__timeline" data-animate="fade-up">
+                <div class="roadmap__line"></div>
+                <div class="roadmap__item" data-animate="fade-up" data-delay="100">
+                    <div class="roadmap__dot roadmap__dot--active"></div>
+                    <div class="roadmap__content">
+                        <span class="roadmap__phase">المرحلة 1</span>
+                        <h3>MVP</h3>
+                        <span class="roadmap__duration">5 أسابيع</span>
+                        <p>المنصة الأساسية + Feed + Auth + إدارة العقارات</p>
+                    </div>
+                </div>
+                <div class="roadmap__item" data-animate="fade-up" data-delay="200">
+                    <div class="roadmap__dot"></div>
+                    <div class="roadmap__content">
+                        <span class="roadmap__phase">المرحلة 2</span>
+                        <h3>Premium</h3>
+                        <span class="roadmap__duration">4 أسابيع</span>
+                        <p>Real-time + إدارة الفرق + نظام التوصيات + حجوزات</p>
+                    </div>
+                </div>
+                <div class="roadmap__item" data-animate="fade-up" data-delay="300">
+                    <div class="roadmap__dot"></div>
+                    <div class="roadmap__content">
+                        <span class="roadmap__phase">المرحلة 3</span>
+                        <h3>AI & Advanced</h3>
+                        <span class="roadmap__duration">4 أسابيع</span>
+                        <p>ذكاء اصطناعي + تحليلات GPT-4 + نظام الإعلانات</p>
+                    </div>
+                </div>
+                <div class="roadmap__item" data-animate="fade-up" data-delay="400">
+                    <div class="roadmap__dot"></div>
+                    <div class="roadmap__content">
+                        <span class="roadmap__phase">المرحلة 4</span>
+                        <h3>Enterprise</h3>
+                        <span class="roadmap__duration">4 أسابيع</span>
+                        <p>مزادات + White Label + أمان متقدم</p>
+                    </div>
+                </div>
+                <div class="roadmap__item" data-animate="fade-up" data-delay="500">
+                    <div class="roadmap__dot roadmap__dot--final"></div>
+                    <div class="roadmap__content">
+                        <span class="roadmap__phase">المرحلة 5</span>
+                        <h3>Launch</h3>
+                        <span class="roadmap__duration">9 أسابيع</span>
+                        <p>اختبار شامل + Beta + إطلاق رسمي</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== CTA / CONTACT ========== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section__header" data-animate="fade-up">
+                <span class="section__tag section__tag--light"><i class="fas fa-handshake"></i> الشراكة</span>
+                <h2 class="section__title section__title--light">كن شريكنا في بناء مستقبل العقار</h2>
+                <p class="section__subtitle section__subtitle--light">نبحث عن مستثمر يشاركنا الرؤية ويؤمن بقوة التكنولوجيا في تحويل السوق العقاري</p>
+            </div>
+            <form class="contact__form" id="contactForm" data-contact data-animate="fade-up">
+                <div class="contact__form-row">
+                    <div class="contact__form-group">
+                        <input type="text" name="name" class="contact__input" placeholder="الاسم الكامل" required>
+                    </div>
+                    <div class="contact__form-group">
+                        <input type="email" name="email" class="contact__input" placeholder="البريد الإلكتروني" required>
+                    </div>
+                </div>
+                <div class="contact__form-group">
+                    <input type="tel" name="phone" class="contact__input" placeholder="+966 5XX XXX XXXX">
+                </div>
+                <div class="contact__form-group">
+                    <textarea name="message" class="contact__input contact__textarea" rows="5" placeholder="أخبرنا كيف يمكننا التعاون..."></textarea>
+                </div>
+                <button type="submit" class="btn btn--white btn--lg contact__submit">
+                    <span>أرسل الرسالة</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+            <div class="contact__social" data-animate="fade-up" data-delay="200">
+                <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#hero" class="logo">
+                        <i class="fas fa-play-circle logo__icon"></i>
+                        <span class="logo__text">عقار فلو</span>
+                    </a>
+                    <p>أول منصة عقارية بنمط TikTok في المنطقة. نجمع بين قوة الفيديو القصير والذكاء الاصطناعي لتقديم تجربة عقارية لا مثيل لها.</p>
+                </div>
+                <div class="footer__links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#vision">الرؤية</a></li>
+                        <li><a href="#platform">المنصة</a></li>
+                        <li><a href="#ai">الذكاء الاصطناعي</a></li>
+                        <li><a href="#ads">الإعلانات</a></li>
+                        <li><a href="#market">الأرقام</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>المزيد</h4>
+                    <ul>
+                        <li><a href="#users">المستخدمون</a></li>
+                        <li><a href="#tech">التقنية</a></li>
+                        <li><a href="#roadmap">خارطة الطريق</a></li>
+                        <li><a href="#screens">الشاشات</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 عقار فلو. جميع الحقوق محفوظة.</p>
+                <p class="footer__made">صُنع بشغف في السعودية <i class="fas fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
